@@ -1,6 +1,7 @@
 # Tech-Stack-Discovery
 
-<img width="1672" height="1003" alt="preview-tech-final" src="https://github.com/user-attachments/assets/b66739f6-f2b7-4e03-82d1-61efe109f307" />
+<img width="1672" height="1003" alt="preview-tech-final" src="https://github.com/user-attachments/assets/8caccc42-ec92-4ebb-aed5-fdd305485651" />
+
 
 
 Tech-Stack-Discovery is a cross-platform CLI tool for artifact-first technology fingerprinting of explicitly authorized assets.
