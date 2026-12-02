@@ -1,0 +1,5 @@
+{"timestamp": "2026-11-28T17:57:07.883284+00:00", "stage": "collection-start"}
+{"timestamp": "2026-11-28T17:57:07.894003+00:00", "stage": "asset-collected", "assetId": 1, "requests": 10, "reasons": []}
+{"timestamp": "2026-11-28T17:57:07.894218+00:00", "stage": "analysis-start"}
+{"timestamp": "2026-11-28T17:57:07.899203+00:00", "stage": "analysis-finish", "evidence": 19, "analyzerIssues": []}
+{"timestamp": "2026-11-28T17:57:07.901389+00:00", "stage": "report-finish", "count": 5, "error": null}

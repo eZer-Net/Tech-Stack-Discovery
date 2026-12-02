@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tech-stack-discovery"
+version = "1.0.0"
+description = "Technology discovery pipeline for Pentester Dashboard"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["httpx[http2,brotli,zstd]>=0.28,<0.29", "websockets>=16,<17"]
+
+[project.scripts]
+tech-stack-discovery = "techfingerprint.cli:main"
+tech-fingerprint = "techfingerprint.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/tech-stack-discovery/config" = ["config/*.json"]
+"share/tech-stack-discovery/schemas" = ["schemas/*.json"]

@@ -1,0 +1,14 @@
+.git
+.github
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+.venv
+build
+dist
+bin/*
+!bin/.gitkeep
+Results/*
+!Results/.gitkeep
+result
+*.swp

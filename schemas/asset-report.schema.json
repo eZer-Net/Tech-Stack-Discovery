@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Asset report",
+  "type": "object",
+  "required": [
+    "assets"
+  ],
+  "properties": {
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "value",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048
+          },
+          "type": {
+            "enum": [
+              "ip",
+              "domain",
+              "subdomain",
+              "url"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 20000
+          },
+          "statusCode": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 100,
+            "maximum": 599
+          },
+          "ports": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "object",
+              "required": [
+                "port"
+              ],
+              "properties": {
+                "port": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 65535
+                },
+                "protocol": {
+                  "enum": [
+                    "tcp",
+                    "udp"
+                  ]
+                },
+                "state": {
+                  "enum": [
+                    "open",
+                    "closed",
+                    "filtered",
+                    "unknown"
+                  ]
+                },
+                "service": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "maxLength": 160,
+                  "minLength": 1
+                },
+                "version": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "maxLength": 120,
+                  "minLength": 1
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "maxLength": 2000
+                }
+              }
+            },
+            "maxItems": 500
+          },
+          "tags": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "maxItems": 100,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 240
+          }
+        }
+      },
+      "maxItems": 2000
+    },
+    "relations": {
+      "type": "array",
+      "maxItems": 5000,
+      "items": {
+        "type": "object",
+        "required": [
+          "parentAssetId",
+          "childAssetId",
+          "relationType"
+        ],
+        "properties": {
+          "parentAssetId": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "childAssetId": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "relationType": {
+            "enum": [
+              "HOSTS",
+              "HAS_SUBDOMAIN",
+              "HAS_URL"
+            ]
+          },
+          "isPrimary": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "portBindings": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "required": [
+          "assetId",
+          "ipAssetId",
+          "port"
+        ],
+        "properties": {
+          "assetId": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "ipAssetId": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "port": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65535
+          },
+          "protocol": {
+            "enum": [
+              "tcp",
+              "udp"
+            ]
+          },
+          "bindingSource": {
+            "enum": [
+              "MANUAL",
+              "URL_INFERRED",
+              "MIGRATED"
+            ]
+          }
+        }
+      }
+    },
+    "unresolvedPorts": {
+      "type": "array",
+      "maxItems": 5000,
+      "items": {
+        "type": "object",
+        "required": [
+          "assetId",
+          "port"
+        ],
+        "properties": {
+          "port": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65535
+          },
+          "protocol": {
+            "enum": [
+              "tcp",
+              "udp"
+            ]
+          },
+          "state": {
+            "enum": [
+              "open",
+              "closed",
+              "filtered",
+              "unknown"
+            ]
+          },
+          "service": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 160,
+            "minLength": 1
+          },
+          "version": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 120,
+            "minLength": 1
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 2000
+          },
+          "assetId": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}

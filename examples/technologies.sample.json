@@ -1,0 +1,37 @@
+{
+  "technologies": [
+    {
+      "name": "React",
+      "version": "18.3.1",
+      "confidence": "certain",
+      "source": "Wappalyzer balanced — fingerprint from HTML, headers and linked resources: React",
+      "bindToAsset": {
+        "type": "subdomain",
+        "value": "app.example.com"
+      },
+      "position": 0
+    },
+    {
+      "name": "WordPress plugin: contact-form-7",
+      "version": "-",
+      "confidence": "likely",
+      "source": "WPScan — WordPress plugin: /wp-content/plugins/contact-form-7/",
+      "bindToAsset": {
+        "type": "subdomain",
+        "value": "app.example.com"
+      },
+      "position": 1
+    },
+    {
+      "name": "Web security (HTTP observations)",
+      "version": "-",
+      "confidence": "certain",
+      "source": "httpx — observed HTTP response metadata: Observed 1/1 HTTP responses. Cookies (Set-Cookie): 1/1 responses; HttpOnly: 1/1 parsed cookies; Secure: 1/1 parsed cookies; SameSite: 1/1 parsed cookies; SameSite modes: strict=0, lax=1, none=0; HSTS: 1/1; CSP: 1/1; CSP-Report-Only: 0/1; X-Frame-Options: 0/1; X-Content-Type-Options: 1/1; Referrer-Policy: 1/1; Permissions-Policy: 0/1; COOP: 0/1; COEP: 0/1; CORP: 0/1. Header counts are present/assessed responses; 0 means not observed, not a vulnerability verdict.",
+      "bindToAsset": {
+        "type": "subdomain",
+        "value": "app.example.com"
+      },
+      "position": 2
+    }
+  ]
+}

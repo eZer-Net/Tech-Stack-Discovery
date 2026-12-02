@@ -1,0 +1,41 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  unit-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python-version: ['3.10', '3.12', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install .
+      - name: Shell and CLI smoke tests
+        run: |
+          bash -n install.sh
+          bash -n tech-stack-discovery
+          TECH_STACK_DISCOVERY_PYTHON=python ./tech-stack-discovery --help
+          python app.py --help
+          python -m techfingerprint --help
+      - name: Unit and local integration tests
+        run: PYTHONPATH=src python -m unittest discover -v
+      - name: Installed package smoke test
+        run: |
+          cd "$(mktemp -d)"
+          tech-stack-discovery --version
+          tech-fingerprint --help
+  docker-runtime:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t tech-stack-discovery .
+      - run: docker run --rm tech-stack-discovery --check-tools
+      - run: docker run --rm -v "$PWD/examples:/input:ro" tech-stack-discovery --input /input/assets.sample.json --non-interactive --prepare-only

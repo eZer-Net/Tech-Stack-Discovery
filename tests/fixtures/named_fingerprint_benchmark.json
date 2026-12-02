@@ -1,0 +1,267 @@
+{
+  "rows": [
+    {
+      "label": "observability-control-plane",
+      "path": "/login",
+      "mime": "text/html",
+      "headers": {
+        "Server": "monit 5.34.4"
+      },
+      "body": "<!doctype html><head><title>Grafana</title></head><body><main>Sign in</main></body>",
+      "expected": [
+        "Grafana",
+        "Monit"
+      ],
+      "excluded": [
+        "Chronograf",
+        "Graylog",
+        "Metabase"
+      ],
+      "versions": {
+        "Grafana": null,
+        "Monit": "5.34.4"
+      },
+      "detectors": {
+        "Grafana": "title document",
+        "Monit": "header server"
+      }
+    },
+    {
+      "label": "source-hosting",
+      "path": "/user/login",
+      "mime": "text/html",
+      "headers": {
+        "Set-Cookie": "i_like_gitea=synthetic; Secure; HttpOnly"
+      },
+      "body": "<title>Code hosting</title><main>Sign in</main>",
+      "expected": [
+        "Gitea"
+      ],
+      "excluded": [
+        "Gogs",
+        "GitLab",
+        "Bitbucket"
+      ],
+      "detectors": {
+        "Gitea": "cookie name"
+      }
+    },
+    {
+      "label": "artifact-repository",
+      "path": "/ui/",
+      "mime": "text/html",
+      "headers": {
+        "Server": "Artifactory/7.90.1"
+      },
+      "body": "<title>Binary artifacts</title><main>Sign in</main>",
+      "expected": [
+        "Artifactory"
+      ],
+      "excluded": [
+        "Nexus Repository Manager",
+        "GitLab"
+      ],
+      "versions": {
+        "Artifactory": "7.90.1"
+      },
+      "detectors": {
+        "Artifactory": "header server"
+      }
+    },
+    {
+      "label": "datastore-admin",
+      "path": "/db/",
+      "mime": "text/html",
+      "headers": {
+        "Set-Cookie": "phpMyAdmin=synthetic; Path=/db/"
+      },
+      "body": "<title>Database administration</title>",
+      "expected": [
+        "phpMyAdmin"
+      ],
+      "excluded": [
+        "Adminer",
+        "mongo-express"
+      ],
+      "detectors": {
+        "phpMyAdmin": "cookie name"
+      }
+    },
+    {
+      "label": "community-platform",
+      "mime": "text/html",
+      "headers": [
+        [
+          "Server",
+          "Mastodon"
+        ],
+        [
+          "Set-Cookie",
+          "_mastodon_session=test123; Secure"
+        ]
+      ],
+      "body": "<title>Example federated community</title>",
+      "expected": [
+        "Mastodon"
+      ],
+      "excluded": [
+        "Gitea",
+        "Fisheye"
+      ],
+      "versions": {
+        "Mastodon": null
+      }
+    },
+    {
+      "label": "static-documentation",
+      "path": "/docs/",
+      "mime": "text/html",
+      "headers": {},
+      "body": "<meta content='Hugo 0.160.2' name='generator'><iframe src='https://www.youtube.com/embed/AAAAaab1234'></iframe>",
+      "expected": [
+        "Hugo",
+        "YouTube"
+      ],
+      "excluded": [
+        "Astro",
+        "Jekyll",
+        "Vimeo"
+      ],
+      "versions": {
+        "Hugo": "0.160.2",
+        "YouTube": null
+      },
+      "detectors": {
+        "Hugo": "meta generator",
+        "YouTube": "embed www.youtube.com"
+      }
+    },
+    {
+      "label": "frontend-lead-form",
+      "mime": "text/html",
+      "headers": {},
+      "body": "<meta name='generator' content='Astro v5.12.3'><script defer src='https://api.pirsch.io/pa.js' id='pianjs'></script><iframe src='https://tally.so/embed/xyz012'></iframe>",
+      "expected": [
+        "Astro",
+        "Pirsch Analytics",
+        "Tally"
+      ],
+      "excluded": [
+        "Typeform",
+        "Google Analytics",
+        "FigJam"
+      ],
+      "versions": {
+        "Astro": "5.12.3"
+      },
+      "detectors": {
+        "Astro": "meta generator",
+        "Tally": "embed tally.so"
+      }
+    },
+    {
+      "label": "consent-and-support",
+      "mime": "text/html",
+      "headers": {},
+      "body": "<script id='usercentrics-cmp' src='https://web.eu1.cmp.usercentrics.eu/ui/loader.js'></script><script id='ze-snippet' src='https://static.zdassets.com/ekr/snippet.js?key=test-key'></script>",
+      "expected": [
+        "Usercentrics CMP",
+        "Zendesk Web Widget"
+      ],
+      "excluded": [
+        "Cookiebot",
+        "Crisp",
+        "Intercom"
+      ],
+      "versions": {
+        "Usercentrics CMP": null
+      },
+      "detectors": {
+        "Zendesk Web Widget": "dom script.id"
+      }
+    },
+    {
+      "label": "media-and-collaboration",
+      "mime": "text/html",
+      "headers": {},
+      "body": "<iframe src='https://player.vimeo.com/video/12345678'></iframe><iframe src='https://embed.figma.com/board/BoardABCDEF1234'></iframe>",
+      "expected": [
+        "Vimeo",
+        "FigJam"
+      ],
+      "excluded": [
+        "Figma",
+        "YouTube",
+        "Wistia"
+      ]
+    },
+    {
+      "label": "training-snippets",
+      "mime": "text/html",
+      "headers": {
+        "Set-Cookie": "session=i_like_gitea"
+      },
+      "body": "<title>Documentation</title><!-- <title>Grafana</title> --><template><script src='https://embed.typeform.com/next/embed.js'></script></template><code>&lt;meta name='generator' content='Hugo 0.160.2'&gt;</code>",
+      "expected": [],
+      "excluded": [
+        "Gitea",
+        "Grafana",
+        "Hugo",
+        "Typeform"
+      ]
+    },
+    {
+      "label": "unrelated-markup-and-deceptive-hosts",
+      "mime": "text/html",
+      "headers": {
+        "Set-Cookie": "BITBUCKETSESSIONID_simulated=1"
+      },
+      "body": "<svg><title>Grafana</title></svg><script id='usercentrics-cmp'></script><script src='https://web.cmp.usercentrics.eu/ui/loader.js'></script><img src='https://tally.so/embed/xyz012'><iframe src='https://player.vimeo.com.example.test/video/12345678'></iframe>",
+      "expected": [],
+      "excluded": [
+        "Bitbucket",
+        "Grafana",
+        "Usercentrics CMP",
+        "Tally",
+        "Vimeo"
+      ]
+    },
+    {
+      "label": "internal-python-dashboard",
+      "mime": "text/html",
+      "headers": {
+        "Server": "SimpleHTTP/0.6 Python/3.13.2"
+      },
+      "body": "<link href=\"https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css\" rel=\"stylesheet\"><title>Dashboard</title>",
+      "expected": [
+        "Python",
+        "Bulma"
+      ],
+      "excluded": [
+        "Pico CSS",
+        "Pure CSS",
+        "Grafana"
+      ],
+      "versions": {
+        "Python": "3.13.2",
+        "Bulma": "1.0.4"
+      },
+      "detectors": {
+        "Python": "header server",
+        "Bulma": "style cdn.jsdelivr.net"
+      }
+    },
+    {
+      "label": "banner-collision",
+      "mime": "text/html",
+      "headers": {
+        "Server": "Artifactory/7.90.1mock"
+      },
+      "body": "<title>Repository examples</title>",
+      "expected": [],
+      "excluded": [
+        "Artifactory"
+      ]
+    }
+  ]
+}

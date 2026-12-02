@@ -1,0 +1,24 @@
+# Generated scans and raw artifacts
+/Results/*
+!/Results/.gitkeep
+/result/
+
+# Runtime tools
+/bin/*
+!/bin/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp

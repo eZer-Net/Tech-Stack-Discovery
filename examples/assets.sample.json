@@ -1,0 +1,59 @@
+{
+  "assets": [
+    {
+      "id": 1,
+      "value": "203.0.113.10",
+      "type": "ip",
+      "ports": [
+        {
+          "port": 22,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "OpenSSH",
+          "version": "9.6p1"
+        },
+        {
+          "port": 8443,
+          "protocol": "tcp",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "value": "example.com",
+      "type": "domain",
+      "statusCode": 301
+    },
+    {
+      "id": 3,
+      "value": "app.example.com",
+      "type": "subdomain",
+      "statusCode": 200
+    }
+  ],
+  "relations": [
+    {
+      "parentAssetId": 1,
+      "childAssetId": 2,
+      "relationType": "HOSTS",
+      "isPrimary": true
+    },
+    {
+      "parentAssetId": 2,
+      "childAssetId": 3,
+      "relationType": "HAS_SUBDOMAIN",
+      "isPrimary": true
+    }
+  ],
+  "portBindings": [
+    {
+      "assetId": 3,
+      "ipAssetId": 1,
+      "port": 8443,
+      "protocol": "tcp",
+      "bindingSource": "MANUAL"
+    }
+  ],
+  "unresolvedPorts": []
+}

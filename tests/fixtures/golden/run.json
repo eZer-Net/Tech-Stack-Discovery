@@ -1,0 +1,59 @@
+{
+  "scanId": "scan-2026-11-28_20-57-07_https-site.test",
+  "createdAt": "2026-11-28T17:57:07.837366+00:00",
+  "stage": 2,
+  "source": "manual",
+  "status": "completed",
+  "assetsCount": 1,
+  "relationsCount": 0,
+  "portBindingsCount": 0,
+  "toolInventory": "logs/tools.json",
+  "eventLog": "logs/pipeline-events.jsonl",
+  "finalReport": "technologies.json",
+  "mode": "unified",
+  "coverage": "within-policy",
+  "settings": {
+    "pause_seconds": 0,
+    "connect_timeout": 2,
+    "read_timeout": 2,
+    "max_requests_per_asset": -1,
+    "max_depth": 2,
+    "max_artifact_depth": 2,
+    "max_redirects": 5,
+    "max_artifact_bytes": 15728640,
+    "max_total_bytes_per_asset": 262144000,
+    "max_references_per_artifact": 5000,
+    "port_scan_top_ports": 1000,
+    "port_scan_ports": "",
+    "command_timeout": 300,
+    "websocket_messages": 3,
+    "websocket_read_timeout": 1,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+    "offline_tools": false,
+    "ca_bundle": "",
+    "path_probe_enabled": false,
+    "path_probe_wordlist": "",
+    "path_probe_per_page": 40,
+    "form_submission": "off"
+  },
+  "assets": [
+    {
+      "assetId": 1,
+      "status": "completed",
+      "requests": 10,
+      "bytes": 744,
+      "reasons": [],
+      "referenceDecisions": {
+        "queued": 8,
+        "outside-origin": 1,
+        "duplicate": 3
+      },
+      "pathProbe": {}
+    }
+  ],
+  "artifactCount": 11,
+  "referenceCount": 12,
+  "technologiesCount": 5,
+  "reportError": null,
+  "analyzerIssues": []
+}

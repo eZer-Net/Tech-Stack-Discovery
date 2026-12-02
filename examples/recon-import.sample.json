@@ -1,0 +1,83 @@
+{
+  "assets": [
+    {
+      "id": 1,
+      "value": "198.51.100.27",
+      "type": "ip",
+      "notes": "found: Documentation fixture | status: On-premises",
+      "ports": [
+        {
+          "port": 80,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "nginx"
+        },
+        {
+          "port": 443,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "https"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "value": "example.com",
+      "type": "domain",
+      "notes": "found: pipeline discovery | status: On-premises",
+      "statusCode": 200
+    },
+    {
+      "id": 3,
+      "value": "api.example.com",
+      "type": "subdomain",
+      "notes": "found: pipeline discovery | status: On-premises",
+      "statusCode": 201
+    }
+  ],
+  "relations": [
+    {
+      "parentAssetId": 1,
+      "childAssetId": 2,
+      "relationType": "HOSTS",
+      "isPrimary": true
+    },
+    {
+      "parentAssetId": 2,
+      "childAssetId": 3,
+      "relationType": "HAS_SUBDOMAIN",
+      "isPrimary": true
+    }
+  ],
+  "portBindings": [
+    {
+      "assetId": 2,
+      "ipAssetId": 1,
+      "port": 80,
+      "protocol": "tcp",
+      "bindingSource": "MANUAL"
+    },
+    {
+      "assetId": 2,
+      "ipAssetId": 1,
+      "port": 443,
+      "protocol": "tcp",
+      "bindingSource": "MANUAL"
+    },
+    {
+      "assetId": 3,
+      "ipAssetId": 1,
+      "port": 80,
+      "protocol": "tcp",
+      "bindingSource": "MANUAL"
+    },
+    {
+      "assetId": 3,
+      "ipAssetId": 1,
+      "port": 443,
+      "protocol": "tcp",
+      "bindingSource": "MANUAL"
+    }
+  ],
+  "unresolvedPorts": []
+}

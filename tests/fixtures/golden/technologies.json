@@ -1,0 +1,56 @@
+{
+  "technologies": [
+    {
+      "name": "core-js",
+      "confidence": "likely",
+      "source": "Where detected: https://site.test/\nDetected by: Tech-Stack-Discovery (Static Analyzer)\nDetection method: Library name and version signature in the content (resource linked from the page)",
+      "bindToAsset": {
+        "type": "url",
+        "value": "https://site.test/"
+      },
+      "position": 0,
+      "version": "3.4.1"
+    },
+    {
+      "name": "HTTP/1.1",
+      "confidence": "certain",
+      "source": "Where detected: https://site.test/\nDetected by: Tech-Stack-Discovery (Header Analyzer)\nDetection method: HTTP protocol version observed in the response",
+      "bindToAsset": {
+        "type": "url",
+        "value": "https://site.test/"
+      },
+      "position": 1
+    },
+    {
+      "name": "Spin.js",
+      "confidence": "likely",
+      "source": "Where detected: https://site.test/\nDetected by: Tech-Stack-Discovery (Static Analyzer)\nDetection method: Technology-specific syntax or code reference (resource linked from the page)",
+      "bindToAsset": {
+        "type": "url",
+        "value": "https://site.test/"
+      },
+      "position": 2
+    },
+    {
+      "name": "Swiper",
+      "confidence": "likely",
+      "source": "Where detected: https://site.test/\nDetected by: Tech-Stack-Discovery (Static Analyzer)\nDetection method: Library name and version signature in the content (resource linked from the page)",
+      "bindToAsset": {
+        "type": "url",
+        "value": "https://site.test/"
+      },
+      "position": 3,
+      "version": "6.8.1"
+    },
+    {
+      "name": "Web security (HTTP observations)",
+      "confidence": "certain",
+      "source": "Where detected: https://site.test/\nDetected by: Tech-Stack-Discovery (Web Security Analyzer)\nDetection method: HTTP security headers and cookie attributes reviewed across collected responses (representative URL shown)",
+      "bindToAsset": {
+        "type": "url",
+        "value": "https://site.test/"
+      },
+      "position": 4
+    }
+  ]
+}

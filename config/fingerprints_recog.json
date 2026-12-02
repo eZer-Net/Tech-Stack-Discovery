@@ -1,0 +1,3231 @@
+{
+  "schema": 1,
+  "origin": {
+    "project": "Rapid7 Recog",
+    "release": "3.1.37",
+    "license": "BSD-2-Clause",
+    "license_sha256": "01fdfefde10cc10049c2924f6d9d4746d398d770af5c133ebced1fc41eaad38a",
+    "files": {
+      "html_title.xml": "588e64f5358420d95d605d369c5a9ddc623d6b9674bac9f3ef6a1bc7d16969b3",
+      "http_cookies.xml": "9462144082f167f33bdbeb5b4a6ca2460995e649d3c82bc892784663d0b98465",
+      "http_servers.xml": "010af0e05688945f669fd804520acf65b0160f89fc7702cc7faf12989a213302",
+      "http_xpoweredby.xml": "ecb0cfcf854a3d7ea6399db97063acc8d3e3899c2ba51b14f8c24208a73e7017",
+      "http_header.x-fortisandbox-version.xml": "041662031e1353b97948ca84a75528441a6a76bce78c4dc4403e28b30060cda1",
+      "http_wwwauth.xml": "c6d5ce5f4740e5972d1b9b1aad10ae406a862ebe616ba4eda38a8ea0a91c76fa"
+    }
+  },
+  "import": {
+    "input_rows_by_file": {
+      "html_title.xml": 460,
+      "http_cookies.xml": 84,
+      "http_servers.xml": 456,
+      "http_xpoweredby.xml": 1,
+      "http_header.x-fortisandbox-version.xml": 1,
+      "http_wwwauth.xml": 79
+    },
+    "accepted_rows_by_file": {
+      "html_title.xml": 81,
+      "http_cookies.xml": 26,
+      "http_servers.xml": 74
+    },
+    "excluded_rows": {
+      "cookie_value_or_ambiguous_name": 41,
+      "generic_banner": 4,
+      "generic_product": 56,
+      "native_product_or_alias": 50,
+      "no_compatible_upstream_example": 6,
+      "no_explicit_service_product": 313,
+      "unanchored_pattern": 3,
+      "unavailable_header": 80,
+      "unbounded_literal": 16,
+      "unsupported_pattern": 252,
+      "unsupported_template": 2,
+      "unsupported_title_shape": 17,
+      "unsupported_version": 24,
+      "weak_title": 36
+    },
+    "duplicate_predicates": 0,
+    "products": 158,
+    "predicates": 182
+  },
+  "products": [
+    {
+      "name": "2Wire Gateway",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "2wire Gateway"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Active Intelligence Engine",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Active Intelligence Engine"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "AD360",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "ad360csrf"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ADAudit Plus",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ADAudit Plus"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ADManager Plus",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine - ADManager Plus"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Adminer",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Login - Adminer"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Agilent License Manager",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "AgilentLicenseManagerService Service"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "AirTunes",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "(?i)AirTunes/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Alibaba Cloud OSS",
+      "category": "object_storage",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "AliyunOSS"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Alteon Web Switch",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "AlteonP"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Amazon Cloud Drive",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Amazon-Cloud-Drive"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Amazon SimpleDB",
+      "category": "database",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Amazon SimpleDB"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Analytics Plus",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "ZROPJSESSIONID"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache ActiveMQ",
+      "category": "message_broker",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Apache ActiveMQ"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache Superset",
+      "category": "analytics",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Superset"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Application Server Web Cache",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "OracleAS-Web-Cache-10g/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Artifactory",
+      "category": "artifact_repository",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "Artifactory/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "AssetExplorer",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine AssetExplorer"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "AVTECH Device Manager",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "AVTECH Device ManageR"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "AWS Snowball",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "AmazonSnowball"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "axhttpd",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "axhttpd/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Bitbucket",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml",
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "BITBUCKETSESSIONID"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "Log in - Bitbucket"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Bugzilla",
+      "category": "project_management",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "Bugzilla_login_request_cookie"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "CakePHP",
+      "category": "framework",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "CAKEPHP"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Chainpoint Node",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "chainpoint-node"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Cherokee",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "Cherokee/{version} (Debian)"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "Cherokee/{version} (Gentoo Linux)"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "Cherokee/{version} (Ubuntu)"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Chronograf",
+      "category": "observability",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Chronograf"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Citrix Web PN Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Citrix Web PN Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "CloudPanel",
+      "category": "hosting_panel",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "cloudpanel"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Consul",
+      "category": "service_discovery",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Consul by HashiCorp"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Control Web Panel",
+      "category": "hosting_panel",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "(?i)cwpsrv"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Couchbase Server",
+      "category": "database",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Couchbase Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Couchbase Sync Gateway",
+      "category": "database",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "Couchbase Sync Gateway/{version}"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "Couchbase Sync Gateway/{version} CE"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "Couchbase Sync Gateway/{version} EE"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Covenant",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Covenant - Login"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Cowboy",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Cowboy"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "cPanel",
+      "category": "hosting_panel",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml",
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "(?i)cpsrvd"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "(?i)cpsrvd/{version}"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "cPanel Login"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Cross Web Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Cross Web Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "CrushFTP Web Interface",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "CrushFTP WebInterface"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "DokuWiki",
+      "category": "cms",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "DokuWiki"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "dotCMS",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "dotCMS Content Management Platform"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Express WebTools",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Oce Express WebTools"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "FastHTTP",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "fasthttp"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "FileRun",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "FileRunSID"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Firewall-1",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "CPWS"
+          ]
+        ],
+        [
+          [
+            "header",
+            "server",
+            "Check Point SVN foundation"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Fireware XTM",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Fireware XTM User Authentication"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Fisheye",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "FESESSIONID"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Flyspray",
+      "category": "project_management",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "flyspray_project"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Folding@home Work Server",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "WS - Folding@home Work Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "FreeNAS",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "FreeNAS"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Gerrit",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Gerrit Code Review"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Gitea",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "i_like_gitea"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "GitLab",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "_gitlab_session"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "GlassFish",
+      "category": "application_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "GlassFish"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "Oracle GlassFish Server {version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Gogs",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "i_like_gogits"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Google Web Services",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "gws"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Grafana",
+      "category": "observability",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Grafana"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Graylog",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Graylog Web Interface"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "gSOAP",
+      "category": "framework",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "gSOAP/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Gunicorn",
+      "category": "application_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "gunicorn"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "HttpProxy",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Mikrotik HttpProxy"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ILOM",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "Oracle-ILOM-Web-Server/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "IOS",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "cisco-IOS"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "JServ",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "JServSessionIdroot"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Jupyter Server",
+      "category": "notebook",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Jupyter Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "JupyterHub",
+      "category": "notebook",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "JupyterHub"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Kangle",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "kangle/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Kerio Control",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Kerio Control Embedded Web Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Kubernetes Dashboard",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Kubernetes Dashboard"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "LibreNMS",
+      "category": "monitoring",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "LibreNMS"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "libwww-perl HTTP daemon",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "libwww-perl-daemon/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ManageEngine Access Manager Plus",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine Access Manager Plus"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ManageEngine Endpoint Central",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine Desktop Central 9"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine Endpoint Central"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ManageEngine Password Manager Pro",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine PasswordManager Pro"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ManageEngine ServiceDesk Plus",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine ServiceDesk Plus"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine ServiceDesk Plus - MSP"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Mastodon",
+      "category": "social",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml",
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "_mastodon_session"
+          ]
+        ],
+        [
+          [
+            "header",
+            "server",
+            "Mastodon"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Metabase",
+      "category": "analytics",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Metabase"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Metasploit",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Metasploit"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "MeterSphere",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "MeterSphere"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "micro_httpd",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "micro_httpd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "mini_httpd",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "mini_httpd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Miniflux",
+      "category": "rss_reader",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Sign In - Miniflux"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "mitmproxy",
+      "category": "reverse_proxy",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "mitmproxy {version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "mongo-express",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml",
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "mongo-express"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "Home - Mongo Express"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Mongoose Embedded Web Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "Mongoose/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Monit",
+      "category": "monitoring",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "monit {version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "N-central",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "N-central Login Redirect"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Nessus",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Nessus"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "NetScaler Gateway",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Netscaler Gateway"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "NetScaler Insight Center",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Citrix NetScaler Insight Center"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Nexus Repository Manager",
+      "category": "artifact_repository",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Nexus Repository Manager"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Octopus Deploy",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Octopus Deploy"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Office 365 Reporter",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Login to AdminDroid Office 365 Reporter"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "OpenEdge Explorer",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "OpenEdge Explorer"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Openfire",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Openfire Admin Console"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "OpenKM",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "OpenKM"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "OpenVPN Access Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "OpenVPN-AS"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "OpManager",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine OpManager"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "OPNSense",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "OPNsense"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Oracle Access Manager",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Bad Oracle Access Manager Request"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Oracle Application Server Containers",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Oracle Containers for J2EE"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "Oracle Application Server Containers for J2EE 10g ({version})"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Oracle iPlanet Web Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml",
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "NSES40Session"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "Oracle-iPlanet-Web-Server/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Oracle Transportation Management",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "OTM - Oracle Transportation Management"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Oracle XML DB",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Oracle XML DB/Oracle Database"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "PAM360",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml",
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "PAM360"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine PAM360"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Paperless-ng",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Paperless-ng sign in"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Paperless-ngx",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Paperless-ngx sign in"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "pfSense",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Netgate pfSense Plus - Login"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "pfSense - Login"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Phabricator",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "phsid"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "phpMyAdmin",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "phpMyAdmin"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Plesk",
+      "category": "hosting_panel",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "sw-cp-server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "category": "monitoring",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Prometheus Time Series Collection and Processing Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Proxygen",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "proxygen-bolt"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "qdPM",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "qdPM8"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Radarr",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Login - Radarr"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Rapid7 Nexpose",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Nexpose Security Console :: Login"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "RealVNC",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "RealVNC/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Redmine",
+      "category": "project_management",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "_redmine_session"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "RomPager",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "RomPager Embedded Web Server Toolkit"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Roundcube",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "roundcube_sessid"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Rundeck",
+      "category": "orchestration",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "RUNDECK ENTERPRISE - Login"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "Rundeck - Login"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "S7/S5 OPC Server",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "S7/S5 OPC Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SAP Internet Graphics Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "SAP Internet Graphics Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SAP Message Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "SAP Message Server, release {version} (LNK)"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SAP NetWeaver Application Server",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "SAP J2EE Engine"
+          ]
+        ],
+        [
+          [
+            "header",
+            "server",
+            "SAP NetWeaver Application Server"
+          ]
+        ],
+        [
+          [
+            "header",
+            "server",
+            "SAP NetWeaver Application Server (ICM)"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "SAP NetWeaver Application Server / ABAP {version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "sfcb",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "sfcHttpd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "ShellInABox",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Shell In A Box"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SmartSense Tool",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Hortonworks SmartSense Tool is loading..."
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SMH",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "HPSMH"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SolarWinds Virtualization Manager",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "SolarWinds Virtualization Manager"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SonarQube",
+      "category": "devops",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "SonarQube"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Sonarr",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Login - Sonarr"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Sophos Email Appliance",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Sophos Email Appliance"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Splunk",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "splunkd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SQL Anywhere",
+      "category": "database",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "SQLAnywhere/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Squid",
+      "category": "reverse_proxy",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "(?i)squid"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SuiteCRM",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "SuiteCRM"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Sunny WebBox",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Sunny WebBox"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Supervisor",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Supervisor Status"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "SupportCenter Plus",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "ManageEngine SupportCenter Plus"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Symantec Endpoint Protection Manager",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml",
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "SEPM"
+          ]
+        ],
+        [
+          [
+            "header",
+            "server",
+            "Symantec Endpoint Protection Manager"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "Symantec Endpoint Protection Manager"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Tableau Server",
+      "category": "analytics",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Tableau"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "TeamSpeak",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "TeamSpeak Server {version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "TigerVNC",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "TigerVNC/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "TinyGS",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "TinyGS Configuration"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Tinyproxy",
+      "category": "reverse_proxy",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "tinyproxy/{version}"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Tivoli Storage Manager",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "IBM Tivoli Storage Manager"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Transmission",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml",
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "Transmission"
+          ]
+        ],
+        [
+          [
+            "title",
+            "document",
+            "Transmission Web Interface"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "TYPO3",
+      "category": "cms",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "fe_typo_user"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "UniFi Video",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "UniFi Video"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Usermin",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Login to Usermin"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "category": "application_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "uvicorn"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Vaultwarden",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Vaultwarden Web Vault"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Webmin",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Login to Webmin"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "WebSphere Load Balancer",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "IBMCBR"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "WSO2 Carbon",
+      "category": "web_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_servers.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_servers.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "header",
+            "server",
+            "WSO2 Carbon Server"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "WSO2 Enterprise Integrator",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "WSO2 Enterprise Integrator (WSO2 EI)"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Zing Vision",
+      "category": "web_application",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/html_title.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "html_title.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "title",
+            "document",
+            "Zing Vision"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Zope",
+      "category": "application_server",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/http_cookies.xml",
+      "origin": "rapid7-recog",
+      "upstream_files": [
+        "http_cookies.xml"
+      ],
+      "patterns": [
+        [
+          [
+            "cookie",
+            "name",
+            "_ZopeId"
+          ]
+        ]
+      ]
+    }
+  ]
+}

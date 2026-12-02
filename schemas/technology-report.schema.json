@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Technology report",
+  "type": "object",
+  "required": [
+    "technologies"
+  ],
+  "properties": {
+    "technologies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "version": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "confidence": {
+            "enum": [
+              "certain",
+              "likely",
+              "unsure"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "maxLength": 1000
+          },
+          "bindToAsset": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "required": [
+              "type",
+              "value"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "ip",
+                  "domain",
+                  "subdomain",
+                  "url"
+                ]
+              },
+              "value": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048
+              }
+            }
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "bindToPort": {
+            "type": "object",
+            "required": [
+              "port",
+              "protocol"
+            ],
+            "properties": {
+              "port": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65535
+              },
+              "protocol": {
+                "enum": [
+                  "tcp",
+                  "udp"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "maxItems": 1000
+    }
+  }
+}

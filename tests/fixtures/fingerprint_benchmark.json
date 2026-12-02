@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "label": "editorial-ga4-and-clarity",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Magazine</title><script async src=\"https://www.googletagmanager.com/gtag/js?id=G-EXAMPLE01\"></script><script async src=\"https://www.clarity.ms/tag/example123\"></script>",
+      "headers": {},
+      "expected": ["Google Analytics", "Microsoft Clarity"],
+      "excluded": ["Google Tag Manager", "Firebase", "Intercom"]
+    },
+    {
+      "label": "gallery-inline-ga4",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Gallery</title><script>window.dataLayer = window.dataLayer || []; function gtag() { window.dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-GALLERY001');</script>",
+      "headers": {},
+      "expected": ["Google Analytics"],
+      "excluded": ["Google Tag Manager", "Microsoft Clarity"]
+    },
+    {
+      "label": "documentation-clarity-loader",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Docs</title><script>const script = document.createElement('script'); script.async = true; script.src = 'https://www.clarity.ms/tag/' + 'example456'; document.head.appendChild(script);</script>",
+      "headers": {},
+      "expected": ["Microsoft Clarity"],
+      "excluded": ["Google Analytics", "Intercom"]
+    },
+    {
+      "label": "collaboration-firebase-module",
+      "mime": "application/javascript",
+      "body": "import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.8.0/firebase-app.js';\nexport const app = initializeApp(window.exampleFirebaseOptions);",
+      "headers": {},
+      "expected": ["Firebase"],
+      "excluded": ["Google Analytics", "Intercom", "Amazon Web Services"]
+    },
+    {
+      "label": "retail-intercom-cloudfront-https-upgrade",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Shop</title><script>window.intercomSettings = {app_id: 'fixture1'}; const messenger = 'https://widget.intercom.io/widget/fixture1'; const script = document.createElement('script'); script.src = messenger; document.head.appendChild(script);</script>",
+      "headers": {"X-Amz-Cf-Id": "SyntheticExampleOnly_CloudFront_001=", "Alt-Svc": "h3=\":443\"; ma=86400"},
+      "expected": ["Intercom", "Amazon CloudFront", "HTTP/3 (advertised)"],
+      "excluded": ["Amazon S3", "Amazon Web Services", "HTTP/3", "Progressive Web App", "PWA"]
+    },
+    {
+      "label": "download-object-storage",
+      "mime": "application/octet-stream",
+      "body": "synthetic object body",
+      "headers": {"X-Amz-Request-Id": "SYNTHETIC000001", "X-Amz-Id-2": "SyntheticExampleOnlyS3Id000001=="},
+      "expected": ["Amazon S3"],
+      "excluded": ["Amazon CloudFront", "Amazon Web Services"]
+    },
+    {
+      "label": "transit-web-app-manifest",
+      "mime": "application/manifest+json",
+      "body": "{\"name\":\"Example Transit\",\"short_name\":\"Transit\",\"display\":\"standalone\",\"start_url\":\"/departures\",\"icons\":[{\"src\":\"/icons/transit.png\",\"sizes\":\"192x192\",\"type\":\"image/png\"}]}",
+      "headers": {},
+      "expected": ["Web App Manifest"],
+      "excluded": ["Progressive Web App", "PWA"]
+    },
+    {
+      "label": "tag-manager-and-google-ads-without-analytics",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Campaign</title><script async src=\"https://www.googletagmanager.com/gtm.js?id=GTM-EXAMPLE1\"></script><script async src=\"https://www.googletagmanager.com/gtag/js?id=AW-123456789\"></script><script>gtag('config', 'AW-123456789');</script>",
+      "headers": {},
+      "expected": ["Google Tag Manager"],
+      "excluded": ["Google Analytics", "Microsoft Clarity"]
+    },
+    {
+      "label": "script-host-and-path-lookalikes",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Team</title><script src=\"https://www.clarity.ms.example.test/tag/example123\"></script><script src=\"https://www.clarity.ms/tag/uet/example123\"></script><script src=\"https://widget.intercom.io/widget/fixture1/help\"></script><script src=\"https://www.gstatic.com/firebasejs/11.8.0/made-up.js\"></script><script src=\"https://www.googletagmanager.com.example.test/gtag/js?id=G-EXAMPLE01\"></script>",
+      "headers": {},
+      "expected": [],
+      "excluded": ["Google Analytics", "Microsoft Clarity", "Firebase", "Intercom"]
+    },
+    {
+      "label": "copied-settings-without-sdk",
+      "mime": "application/javascript",
+      "body": "const firebaseConfig = {authDomain: 'fixture.firebaseapp.com', projectId: 'fixture'}; window.intercomSettings = {app_id: 'fixture1'}; const clarity = 'clear';",
+      "headers": {},
+      "expected": [],
+      "excluded": ["Firebase", "Intercom", "Microsoft Clarity"]
+    },
+    {
+      "label": "single-amazon-request-id",
+      "mime": "text/plain",
+      "body": "synthetic object body",
+      "headers": {"X-Amz-Request-Id": "SYNTHETIC000001", "X-Cache": "HIT"},
+      "expected": [],
+      "excluded": ["Amazon S3", "Amazon CloudFront", "Amazon Web Services"]
+    },
+    {
+      "label": "alt-svc-without-current-http3-token",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Status</title>",
+      "headers": {"Alt-Svc": "h2=\":443\", h3-29=\":443\"; ma=60"},
+      "expected": [],
+      "excluded": ["HTTP/3 (advertised)", "HTTP/3"]
+    },
+    {
+      "label": "unlinked-json-with-manifest-like-fields",
+      "mime": "application/json",
+      "body": "{\"name\":\"Example Transit\",\"short_name\":\"Transit\",\"display\":\"standalone\",\"start_url\":\"/departures\",\"icons\":[]}",
+      "headers": {},
+      "expected": [],
+      "excluded": ["Web App Manifest", "Progressive Web App", "PWA"]
+    },
+    {
+      "label": "unverified-manifest-link-and-worker-registration",
+      "mime": "text/html",
+      "body": "<!doctype html><title>Example Reader</title><link rel=\"manifest\" href=\"/application-settings.json\"><script>navigator.serviceWorker.register('/sw.js');</script>",
+      "headers": {},
+      "expected": [],
+      "excluded": ["Web App Manifest", "Progressive Web App", "PWA"]
+    }
+  ]
+}

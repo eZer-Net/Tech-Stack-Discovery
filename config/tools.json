@@ -1,0 +1,63 @@
+{
+  "tools": [
+    {
+      "name": "Retire.js",
+      "command": "retire",
+      "category": "javascript",
+      "optional": false,
+      "description": "Identifies JavaScript libraries and versions using known signatures.",
+      "versionArgs": [
+        "--version"
+      ],
+      "expectedTokens": [],
+      "installer": {
+        "kind": "npm_package",
+        "package": "retire",
+        "entrypoint": "retire"
+      }
+    },
+    {
+      "name": "Syft",
+      "command": "syft",
+      "category": "packages",
+      "optional": false,
+      "description": "Inventories packages using manifests, lockfiles and source files.",
+      "versionArgs": [
+        "version"
+      ],
+      "expectedTokens": [
+        "syft",
+        "version"
+      ],
+      "installer": {
+        "kind": "github_release",
+        "repo": "anchore/syft",
+        "binary": "syft"
+      }
+    },
+    {
+      "name": "Nmap",
+      "command": "nmap",
+      "category": "infra",
+      "optional": false,
+      "description": "Discovers TCP ports for manually entered IPs and identifies services.",
+      "versionArgs": [
+        "--version"
+      ],
+      "expectedTokens": [
+        "nmap version"
+      ],
+      "installer": {
+        "kind": "debian_package",
+        "packages": [
+          "nmap",
+          "nmap-common"
+        ],
+        "entrypoint": "usr/bin/nmap",
+        "dataDir": "usr/share/nmap",
+        "dataEnv": "NMAPDIR",
+        "brewFormula": "nmap"
+      }
+    }
+  ]
+}

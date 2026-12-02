@@ -1,0 +1,1939 @@
+{
+  "schema": 1,
+  "products": [
+    {
+      "name": "Application Insights JavaScript SDK",
+      "category": "monitoring",
+      "source": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/javascript-sdk-configuration",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "js.monitor.azure.com",
+            "/scripts/b/ai.3.gbl.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Auth0.js",
+      "category": "identity",
+      "source": "https://support.auth0.com/center/s/article/Build-a-Fully-Custom-Login-Page",
+      "license": "MIT (Auth0.js)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.auth0.com",
+            "/js/auth0/{version}/auth0.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable reference to the versioned Auth0.js SDK hosted by Auth0.",
+      "false_positive": "The SDK can be referenced without creating an active Auth0 user session.",
+      "related": [
+        "OpenID Connect"
+      ],
+      "version_method": "Full version captured from the documented path"
+    },
+    {
+      "name": "Cloudflare Web Analytics",
+      "category": "analytics",
+      "source": "https://developers.cloudflare.com/web-analytics/get-started/web-analytics-spa/",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "static.cloudflareinsights.com",
+            "/beacon.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script path dedicated to the Cloudflare JavaScript beacon.",
+      "false_positive": "The HTML integration does not identify the site CDN or prove successful measurement.",
+      "related": [
+        "Cloudflare"
+      ],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Cookiebot",
+      "category": "consent_management",
+      "source": "https://support.cookiebot.com/hc/en-us/articles/360009074960-Automatic-cookie-blocking",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "consent.cookiebot.com",
+            "/uc.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Crisp",
+      "category": "customer_support",
+      "source": "https://docs.crisp.chat/guides/chatbox-sdks/web-sdk/npm/",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "client.crisp.chat",
+            "/l.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Datadog Browser RUM",
+      "category": "observability",
+      "source": "https://docs.datadoghq.com/real_user_monitoring/browser/setup/client/",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/us1/v7/datadog-rum.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/eu1/v7/datadog-rum.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/ap1/v7/datadog-rum.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/ap2/v7/datadog-rum.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/us3/v7/datadog-rum.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/us5/v7/datadog-rum.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/uk1/v7/datadog-rum.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.datadoghq-browser-agent.com",
+            "/datadog-rum-v7.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Fathom Analytics",
+      "category": "analytics",
+      "source": "https://usefathom.com/docs/script/embed",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.usefathom.com",
+            "/script.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Firebase",
+      "category": "cloud_platform",
+      "source": "https://firebase.google.com/docs/web/setup",
+      "license": "Apache-2.0 (Firebase JS SDK)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "module",
+            "www.gstatic.com",
+            "/firebasejs/{version}/firebase-app.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "www.gstatic.com",
+            "/firebasejs/{version}/firebase-app.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Static module import or executable script URL for firebase-app.js on the official CDN.",
+      "false_positive": "The SDK reference does not establish Firebase Hosting, Firestore or a deployed backend.",
+      "related": [],
+      "version_method": "Full version captured from the documented path",
+      "aliases": [
+        "Firebase JavaScript SDK"
+      ]
+    },
+    {
+      "name": "Google Analytics",
+      "category": "analytics",
+      "source": "https://developers.google.com/analytics/devguides/collection/ga4/troubleshoot",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script_feature",
+            "Google Analytics GA4 configuration",
+            "observed"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable GA4 configuration pairs a gtag wrapper backed by dataLayer with a GA4 destination.",
+      "false_positive": "Copied or consent-gated configuration may appear before analytics executes.",
+      "related": [
+        "Google Tag Manager"
+      ],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Intercom",
+      "category": "customer_support",
+      "source": "https://developers.intercom.com/installing-intercom/web/installation",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "loader",
+            "widget.intercom.io",
+            "/widget/{id}"
+          ]
+        ],
+        [
+          [
+            "loader",
+            "widget.intercom.io",
+            "/widget/"
+          ]
+        ]
+      ],
+      "evidence_note": "A script element is created, assigned a documented Messenger URL and inserted.",
+      "false_positive": "An official URL can be a conditional branch that never executes.",
+      "related": [],
+      "version_method": "No exact version available",
+      "aliases": [
+        "Intercom Messenger"
+      ]
+    },
+    {
+      "name": "Mapbox GL JS",
+      "category": "mapping",
+      "source": "https://docs.mapbox.com/mapbox-gl-js/guides/get-started/use-with-cdn/",
+      "license": "Version-specific Mapbox GL JS license; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "api.mapbox.com",
+            "/mapbox-gl-js/v{version}/mapbox-gl.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "api.mapbox.com",
+            "/mapbox-gl-js/v{version}/mapbox-gl-csp.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "Full version captured from the documented path"
+    },
+    {
+      "name": "Microsoft Clarity",
+      "category": "analytics",
+      "source": "https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup",
+      "license": "MIT (Clarity open-source SDK)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "www.clarity.ms",
+            "/tag/{id}"
+          ]
+        ],
+        [
+          [
+            "loader",
+            "www.clarity.ms",
+            "/tag/{id}"
+          ]
+        ],
+        [
+          [
+            "loader",
+            "www.clarity.ms",
+            "/tag/"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable project script reference or structural JavaScript loader.",
+      "false_positive": "A loader can be consent-gated and the script may fail to load.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "OneSignal",
+      "category": "push_notifications",
+      "source": "https://documentation.onesignal.com/docs/en/web-sdk-setup",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.onesignal.com",
+            "/sdks/web/v16/OneSignalSDK.page.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "OneTrust",
+      "category": "consent_management",
+      "source": "https://developer.onetrust.com/onetrust/docs/display-preference-center",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.cookielaw.org",
+            "/scripttemplates/otSDKStub.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Paddle.js",
+      "category": "payment",
+      "source": "https://developer.paddle.com/paddle-js/about/",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.paddle.com",
+            "/paddle/v2/paddle.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Plausible Analytics",
+      "category": "analytics",
+      "source": "https://plausible.github.io/docs/plausible-script",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "plausible.io",
+            "/js/script.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Razorpay Checkout",
+      "category": "payment",
+      "source": "https://hdfcbank-collectnow-docs.razorpay.com/payments/server-integration/python/integration-steps/",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "checkout.razorpay.com",
+            "/v1/checkout.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Simple Analytics",
+      "category": "analytics",
+      "source": "https://docs.simpleanalytics.com/create-plugin",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "scripts.simpleanalyticscdn.com",
+            "/latest.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Umami",
+      "category": "analytics",
+      "source": "https://docs.umami.is/docs/bypass-ad-blockers",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cloud.umami.is",
+            "/script.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script element pointing to the documented provider host and path.",
+      "false_positive": "A declared provider script can be blocked or unused at runtime.",
+      "related": [],
+      "version_method": "No exact version available"
+    },
+    {
+      "name": "Astro",
+      "category": "framework",
+      "source": "https://docs.astro.build/en/reference/api-reference/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "meta_pattern",
+            "generator",
+            "Astro v{version}"
+          ]
+        ]
+      ],
+      "evidence_note": "Published form of the HTML generator meta tag.",
+      "false_positive": "Generator values can be copied by a template.",
+      "version_method": "Explicit numeric release in generator metadata.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Hugo",
+      "category": "static_site_generator",
+      "source": "https://gohugo.io/functions/hugo/generator/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "meta_pattern",
+            "generator",
+            "Hugo {version}"
+          ]
+        ]
+      ],
+      "evidence_note": "Published form of the HTML generator meta tag.",
+      "false_positive": "Generator values can be copied by a template.",
+      "version_method": "Explicit numeric release in generator metadata.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Jekyll",
+      "category": "static_site_generator",
+      "source": "https://github.com/jekyll/jekyll-seo-tag/blob/master/lib/template.html",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "meta_pattern",
+            "generator",
+            "Jekyll v{version}"
+          ]
+        ]
+      ],
+      "evidence_note": "Published form of the HTML generator meta tag.",
+      "false_positive": "Generator values can be copied by a template.",
+      "version_method": "Explicit numeric release in generator metadata.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Eleventy",
+      "category": "static_site_generator",
+      "source": "https://www.11ty.dev/docs/data-eleventy-supplied/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "meta_pattern",
+            "generator",
+            "Eleventy v{version}"
+          ]
+        ]
+      ],
+      "evidence_note": "Published form of the HTML generator meta tag.",
+      "false_positive": "Generator values can be copied by a template.",
+      "version_method": "Explicit numeric release in generator metadata.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Tally",
+      "category": "form_builder",
+      "source": "https://tally.so/help/capture-attribution-data-in-tally-with-attributer",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "embed",
+            "tally.so",
+            "/embed/{id}"
+          ]
+        ]
+      ],
+      "evidence_note": "Iframe source matches the published host and embed path.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Figma",
+      "category": "design",
+      "source": "https://developers.figma.com/docs/embeds/embed-figma-file/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "embed",
+            "embed.figma.com",
+            "/design/{id}"
+          ]
+        ],
+        [
+          [
+            "embed",
+            "embed.figma.com",
+            "/proto/{id}"
+          ]
+        ]
+      ],
+      "evidence_note": "Iframe source matches the published host and embed path.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "FigJam",
+      "category": "collaboration",
+      "source": "https://developers.figma.com/docs/embeds/embed-figma-file/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "embed",
+            "embed.figma.com",
+            "/board/{id}"
+          ]
+        ]
+      ],
+      "evidence_note": "Iframe source matches the published host and embed path.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Google Maps Embed API",
+      "category": "mapping",
+      "source": "https://developers.google.com/maps/documentation/embed/embedding-map/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "embed",
+            "www.google.com",
+            "/maps/embed/v1/place"
+          ]
+        ],
+        [
+          [
+            "embed",
+            "www.google.com",
+            "/maps/embed/v1/view"
+          ]
+        ],
+        [
+          [
+            "embed",
+            "www.google.com",
+            "/maps/embed/v1/directions"
+          ]
+        ],
+        [
+          [
+            "embed",
+            "www.google.com",
+            "/maps/embed/v1/streetview"
+          ]
+        ],
+        [
+          [
+            "embed",
+            "www.google.com",
+            "/maps/embed/v1/search"
+          ]
+        ]
+      ],
+      "evidence_note": "Iframe source matches the published host and embed path.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Vimeo",
+      "category": "video",
+      "source": "https://help.vimeo.com/hc/en-us/articles/30021987305873-How-do-I-embed-parameters-to-a-Vimeo-com-URL",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "embed",
+            "player.vimeo.com",
+            "/video/{id}"
+          ]
+        ]
+      ],
+      "evidence_note": "Iframe source matches the published host and embed path.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "YouTube",
+      "category": "video",
+      "source": "https://developers.google.com/youtube/player_parameters/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "embed",
+            "www.youtube.com",
+            "/embed/{id}"
+          ]
+        ]
+      ],
+      "evidence_note": "Iframe source matches the published host and embed path.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Calendly",
+      "category": "scheduling",
+      "source": "https://developer.calendly.com/api-docs/overview/embedding/getting-started",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "assets.calendly.com",
+            "/assets/external/widget.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script declaration matches the published integration.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "hCaptcha",
+      "category": "anti_bot",
+      "source": "https://docs.hcaptcha.com/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "js.hcaptcha.com",
+            "/1/api.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script declaration matches the published integration.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "iubenda",
+      "category": "consent_management",
+      "source": "https://www.iubenda.com/en/help/1177-cookie-solution-getting-started/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.iubenda.com",
+            "/cs/iubenda_cs.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script declaration matches the published integration.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Pirsch Analytics",
+      "category": "analytics",
+      "source": "https://docs.pirsch.io/get-started/frontend-integration",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "api.pirsch.io",
+            "/pa.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script declaration matches the published integration.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Typeform",
+      "category": "form_builder",
+      "source": "https://github.com/Typeform/embed/blob/main/packages/embed/README.md",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "embed.typeform.com",
+            "/next/embed.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script declaration matches the published integration.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Wistia",
+      "category": "video",
+      "source": "https://docs.wistia.com/docs/player-embed-api",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "fast.wistia.com",
+            "/player.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script declaration matches the published integration.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Zendesk Web Widget",
+      "category": "customer_support",
+      "source": "https://developer.zendesk.com/documentation/classic-web-widget-sdks/web-widget/quickstart-tutorials/creating-a-launcher-for-the-web-widget/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "static.zdassets.com",
+            "/ekr/snippet.js"
+          ],
+          [
+            "dom",
+            "script.id",
+            "ze-snippet"
+          ]
+        ]
+      ],
+      "evidence_note": "Executable script declaration matches the published integration.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Usercentrics CMP",
+      "category": "consent_management",
+      "source": "https://support.usercentrics.com/hc/en-us/articles/18940253529628-Serving-Usercentrics-resources-from-a-European-CDN",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "web.cmp.usercentrics.eu",
+            "/ui/loader.js"
+          ],
+          [
+            "dom",
+            "script.id",
+            "usercentrics-cmp"
+          ]
+        ],
+        [
+          [
+            "script",
+            "web.eu1.cmp.usercentrics.eu",
+            "/ui/loader.js"
+          ],
+          [
+            "dom",
+            "script.id",
+            "usercentrics-cmp"
+          ]
+        ]
+      ],
+      "evidence_note": "Published regional loader and script identifier are both present.",
+      "false_positive": "The declared integration can be blocked or never initialized.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Python",
+      "category": "language",
+      "source": "https://github.com/python/cpython/blob/3.13/Lib/http/server.py",
+      "license": "PSF-2.0 (CPython; no source code redistributed)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "header_pattern",
+            "server",
+            "BaseHTTP/0.6 Python/{version}"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "SimpleHTTP/0.6 Python/{version}"
+          ]
+        ],
+        [
+          [
+            "header_pattern",
+            "server",
+            "WSGIServer/0.2 CPython/{version}"
+          ]
+        ]
+      ],
+      "evidence_note": "An exact reference HTTP server banner explicitly names the Python runtime.",
+      "false_positive": "Middleware can copy or forward a Server banner.",
+      "version_method": "The version is taken from the interpreter token, independently of the HTTP handler version.",
+      "related_sources": [
+        "https://github.com/python/cpython/blob/3.13/Lib/wsgiref/simple_server.py"
+      ],
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Bulma",
+      "category": "css_framework",
+      "source": "https://bulma.io/documentation/start/installation/",
+      "license": "MIT",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "style",
+            "cdn.jsdelivr.net",
+            "/npm/bulma@{version}/css/bulma.min.css"
+          ]
+        ]
+      ],
+      "evidence_note": "HTML stylesheet link points to the published CSS distribution.",
+      "false_positive": "A declared stylesheet can fail to load, and the same styles may be served from a local copy.",
+      "version_method": "Full SemVer from a pinned CDN URL. Major-only paths are unversioned.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Pure CSS",
+      "category": "css_framework",
+      "source": "https://pure-css.github.io/customize/",
+      "license": "BSD-3-Clause",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "style",
+            "cdn.jsdelivr.net",
+            "/npm/purecss@{version}/build/pure-min.css"
+          ]
+        ],
+        [
+          [
+            "style",
+            "unpkg.com",
+            "/purecss@{version}/build/pure-min.css"
+          ]
+        ],
+        [
+          [
+            "style",
+            "cdnjs.cloudflare.com",
+            "/ajax/libs/pure/{version}/pure-min.css"
+          ]
+        ]
+      ],
+      "evidence_note": "HTML stylesheet link points to the published CSS distribution.",
+      "false_positive": "A declared stylesheet can fail to load, and the same styles may be served from a local copy.",
+      "version_method": "Full SemVer from a pinned CDN URL. Major-only paths are unversioned.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Pico CSS",
+      "category": "css_framework",
+      "source": "https://picocss.com/docs",
+      "license": "MIT",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "style",
+            "cdn.jsdelivr.net",
+            "/npm/@picocss/pico@{version}/css/pico.min.css"
+          ]
+        ],
+        [
+          [
+            "style",
+            "cdn.jsdelivr.net",
+            "/npm/@picocss/pico@1/css/pico.min.css"
+          ]
+        ],
+        [
+          [
+            "style",
+            "cdn.jsdelivr.net",
+            "/npm/@picocss/pico@2/css/pico.min.css"
+          ]
+        ]
+      ],
+      "evidence_note": "HTML stylesheet link points to the published CSS distribution.",
+      "false_positive": "A declared stylesheet can fail to load, and the same styles may be served from a local copy.",
+      "version_method": "Full SemVer from a pinned CDN URL. Major-only paths are unversioned.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Square Web Payments SDK",
+      "category": "payment",
+      "source": "https://developer.squareup.com/reference/sdks/web/payments",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "web.squarecdn.com",
+            "/v1/square.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "sandbox.web.squarecdn.com",
+            "/v1/square.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Amazon Pay Checkout",
+      "category": "payment",
+      "source": "https://www.developer.amazon.com/docs/amazon-pay-checkout/v1-amazon-pay-script.html",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "static-na.payments-amazon.com",
+            "/checkout.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "static-eu.payments-amazon.com",
+            "/checkout.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "static-fe.payments-amazon.com",
+            "/checkout.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Authorize.net Accept.js",
+      "category": "payment",
+      "source": "https://developer.authorize.net/api/reference/features/acceptjs.html",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "js.authorize.net",
+            "/v1/Accept.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "js.authorize.net",
+            "/v3/AcceptUI.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "jstest.authorize.net",
+            "/v1/Accept.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "jstest.authorize.net",
+            "/v3/AcceptUI.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Adyen Web",
+      "category": "payment",
+      "source": "https://docs.adyen.com/standard/integration/drop-in/best-practices",
+      "license": "MIT (Adyen Web)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "checkoutshopper-test.cdn.adyen.com",
+            "/checkoutshopper/sdk/{version}/adyen.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "checkoutshopper-live.cdn.adyen.com",
+            "/checkoutshopper/sdk/{version}/adyen.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "checkoutshopper-live-us.cdn.adyen.com",
+            "/checkoutshopper/sdk/{version}/adyen.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "checkoutshopper-live-au.cdn.adyen.com",
+            "/checkoutshopper/sdk/{version}/adyen.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "checkoutshopper-live-nea.cdn.adyen.com",
+            "/checkoutshopper/sdk/{version}/adyen.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "checkoutshopper-live-in.cdn.adyen.com",
+            "/checkoutshopper/sdk/{version}/adyen.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Okta Sign-In Widget",
+      "category": "identity",
+      "source": "https://developer.okta.com/docs/guides/embedded-siw/main/",
+      "license": "Apache-2.0 (widget)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "global.oktacdn.com",
+            "/okta-signin-widget/{version}/js/okta-sign-in.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "BugSnag Browser SDK",
+      "category": "error_tracking",
+      "source": "https://docs.bugsnag.com/platforms/javascript/cdn-guide/",
+      "license": "MIT (SDK)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "d2wy8f7a9ursnm.cloudfront.net",
+            "/v9/bugsnag.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Rollbar.js",
+      "category": "error_tracking",
+      "source": "https://docs.rollbar.com/docs/javascript",
+      "license": "MIT",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.rollbar.com",
+            "/rollbarjs/refs/tags/v{version}/rollbar.min.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdnjs.cloudflare.com",
+            "/ajax/libs/rollbar.js/{version}/rollbar.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "New Relic Browser Agent",
+      "category": "observability",
+      "source": "https://docs.newrelic.com/docs/browser/browser-monitoring/installation/install-browser-monitoring-agent/",
+      "license": "Apache-2.0 (browser agent)",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "js-agent.newrelic.com",
+            "/nr-loader-spa-current.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Servicepipe Widget CAPTCHA",
+      "category": "anti_bot",
+      "source": "https://docs.servicepipe.ru/spc/api_integration",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "captcha.servicepipe.tech",
+            "/captcha.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Servicepipe Digital Fraud Protection",
+      "category": "anti_bot",
+      "source": "https://docs.servicepipe.ru/digital_fraud_protection/Integration",
+      "license": "Public documentation; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "fp.servicepipe.tech",
+            "/fp/v1/{id}/fp.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "MapLibre GL JS",
+      "category": "mapping",
+      "source": "https://maplibre.org/maplibre-gl-js/docs/",
+      "license": "BSD-3-Clause",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "module",
+            "unpkg.com",
+            "/maplibre-gl@{version}/dist/maplibre-gl.mjs"
+          ]
+        ],
+        [
+          [
+            "module",
+            "unpkg.com",
+            "/maplibre-gl@^6.20.0/dist/maplibre-gl.mjs"
+          ]
+        ],
+        [
+          [
+            "script",
+            "unpkg.com",
+            "/maplibre-gl@{version}/dist/maplibre-gl.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "unpkg.com",
+            "/maplibre-gl@^5/dist/maplibre-gl.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Leaflet",
+      "category": "mapping",
+      "source": "https://leafletjs.com/download.html",
+      "license": "BSD-2-Clause",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/leaflet@{version}/dist/leaflet.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/leaflet@{version}/dist/leaflet-global.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "unpkg.com",
+            "/leaflet@{version}/dist/leaflet.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "unpkg.com",
+            "/leaflet@{version}/dist/leaflet-global.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "MathJax",
+      "category": "library",
+      "source": "https://docs.mathjax.org/en/latest/web/components/combined.html",
+      "license": "Apache-2.0",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@{version}/tex-chtml.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@{version}/tex-mml-chtml.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@{version}/mml-chtml.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@{version}/tex-svg.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@4/tex-chtml.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@4/tex-mml-chtml.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@4/mml-chtml.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/mathjax@4/tex-svg.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Swagger UI",
+      "category": "api_documentation",
+      "source": "https://swagger.io/docs/open-source-tools/swagger-ui/usage/installation/",
+      "license": "Apache-2.0",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "unpkg.com",
+            "/swagger-ui-dist@{version}/swagger-ui-bundle.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Masonry",
+      "category": "library",
+      "source": "https://github.com/desandro/masonry",
+      "license": "MIT",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "unpkg.com",
+            "/masonry-layout@{version}/dist/masonry.pkgd.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "PeerJS",
+      "category": "library",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Build_a_phone_with_peerjs/Setup",
+      "license": "MIT",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "unpkg.com",
+            "/peerjs@{version}/dist/peerjs.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "PlayCanvas Engine",
+      "category": "library",
+      "source": "https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Building_up_a_basic_demo_with_PlayCanvas/engine",
+      "license": "MIT",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/playcanvas@{version}/build/playcanvas.mjs"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Three.js",
+      "category": "library",
+      "source": "https://threejs.org/manual/en/installation.html",
+      "license": "MIT",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/three@{version}/build/three.module.js"
+          ]
+        ],
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/three@{version}/build/three.webgpu.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference, module import or stylesheet link.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "A full release is reported only for an exact version segment.",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Doxygen",
+      "category": "static_site_generator",
+      "source": "https://github.com/doxygen/doxygen/blob/master/templates/html/header.html",
+      "license": "GPL-2.0; template code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "meta_pattern",
+            "generator",
+            "Doxygen {version}"
+          ]
+        ]
+      ],
+      "evidence_note": "Generated HTML declares Doxygen and its version.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "Full numeric generator version",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Sphinx",
+      "category": "static_site_generator",
+      "source": "https://github.com/sphinx-doc/sphinx/blob/master/sphinx/builders/html/__init__.py",
+      "license": "BSD-2-Clause",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "relative_script",
+            "suffix",
+            "_static/documentation_options.js"
+          ],
+          [
+            "relative_script",
+            "suffix",
+            "_static/doctools.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Two generated Sphinx JavaScript references appear on one saved document.",
+      "false_positive": "A declaration can be copied, disabled, or served without its original integration.",
+      "version_method": "No exact version available",
+      "origin": "official-docs-2026-11"
+    },
+    {
+      "name": "Apache ECharts",
+      "category": "library",
+      "source": "https://echarts.apache.org/handbook/en/how-to/cross-platform/server/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/echarts/ssr/client/dist/index.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "No exact release in the documented URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Braintree JS SDK",
+      "category": "payment",
+      "source": "https://developer.paypal.com/braintree/docs/guides/client-sdk/setup/javascript/v3",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "js.braintreegateway.com",
+            "/web/{version}/js/client.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Chargebee.js",
+      "category": "payment",
+      "source": "https://www.chargebee.com/docs/js/settingup-api-ref",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "js.chargebee.com",
+            "/v2/chargebee.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "No exact release in the documented URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Chart.js",
+      "category": "library",
+      "source": "https://www.chartjs.org/docs/latest/getting-started/integration.html",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/chart.js@{version}/dist/chart.umd.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Cloudinary Upload Widget",
+      "category": "file_upload",
+      "source": "https://cloudinary.com/documentation/upload_widget",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "upload-widget.cloudinary.com",
+            "/latest/global/all.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "upload-widget.cloudinary.com",
+            "/{version}/global/all.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "FastSpring Store Builder",
+      "category": "payment",
+      "source": "https://developer.fastspring.com/reference/store-builder-library-overview",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "sbl.onfastspring.com",
+            "/sbl/{version}/fastspring-builder.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Friendly Captcha",
+      "category": "anti_bot",
+      "source": "https://developer.friendlycaptcha.com/docs/v2/getting-started/install",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/@friendlycaptcha/sdk@{version}/site.min.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/@friendlycaptcha/sdk@{version}/site.compat.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "InstantSearch.js",
+      "category": "library",
+      "source": "https://community.algolia.com/talksearch/instantsearch-js.html",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/instantsearch.js@{version}"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Lemon Squeezy",
+      "category": "payment",
+      "source": "https://docs.lemonsqueezy.com/guides/developer-guide/lemonjs",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "app.lemonsqueezy.com",
+            "/js/lemon.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "No exact release in the documented URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Mermaid",
+      "category": "library",
+      "source": "https://mermaid.js.org/config/usage",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/mermaid@{version}/dist/mermaid.esm.min.mjs"
+          ]
+        ],
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/mermaid@12/dist/mermaid.esm.min.mjs"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Redoc",
+      "category": "api_documentation",
+      "source": "https://github.com/Redocly/redoc",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "cdn.redoc.ly",
+            "/redoc/v3.x/bundles/redoc.standalone.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "No exact release in the documented URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Scalar API Reference",
+      "category": "api_documentation",
+      "source": "https://scalar.com/products/api-references/integrations/html-js",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/@scalar/api-reference/esm.js"
+          ]
+        ],
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/@scalar/api-reference@{version}/esm.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Uploadcare File Uploader",
+      "category": "file_upload",
+      "source": "https://uploadcare.com/docs/file-uploader/installation/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/@uploadcare/file-uploader@v1/web/file-uploader.min.js"
+          ]
+        ],
+        [
+          [
+            "module",
+            "cdn.jsdelivr.net",
+            "/npm/@uploadcare/file-uploader@{version}/web/file-uploader.min.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/@uploadcare/file-uploader@v1/web/file-uploader.iife.min.js"
+          ]
+        ],
+        [
+          [
+            "script",
+            "cdn.jsdelivr.net",
+            "/npm/@uploadcare/file-uploader@{version}/web/file-uploader.iife.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    },
+    {
+      "name": "Uppy",
+      "category": "file_upload",
+      "source": "https://uppy.io/docs/locales/",
+      "license": "Public upstream identifiers; product code not redistributed",
+      "confidence": "likely",
+      "patterns": [
+        [
+          [
+            "script",
+            "releases.transloadit.com",
+            "/uppy/v{version}/uppy.min.js"
+          ]
+        ]
+      ],
+      "evidence_note": "Documented host and path in an executable script reference or static module specifier.",
+      "false_positive": "A page can retain a demonstration or unused integration declaration.",
+      "version_method": "Exact release declared in the URL",
+      "origin": "official-docs-2026-12"
+    }
+  ]
+}

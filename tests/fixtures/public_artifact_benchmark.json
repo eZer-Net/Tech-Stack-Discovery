@@ -1,0 +1,498 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "label": "scan-2026-11-29_09-13-15_lesta.ru",
+      "kind": "inventory",
+      "path": "scan-2026-11-29_09-13-15_lesta.ru",
+      "expected": [
+        "Django",
+        "jQuery",
+        "URI.js",
+        "imagesLoaded",
+        "Raven.js",
+        "Mailcheck",
+        "jQuery Cookie",
+        "Backbone.js"
+      ],
+      "excluded": [
+        "React",
+        "Sphinx",
+        "Square Web Payments SDK"
+      ],
+      "versions": {
+        "URI.js": "1.17.0",
+        "imagesLoaded": "3.1.8",
+        "Raven.js": "1.1.18",
+        "Mailcheck": "1.1",
+        "jQuery Cookie": "1.1",
+        "Backbone.js": "1.1.2"
+      },
+      "annotation": "Captured project artifacts and their verified offline observations.",
+      "categories": {
+        "Django": "framework",
+        "jQuery": "library",
+        "URI.js": "library",
+        "imagesLoaded": "library",
+        "Raven.js": "error_tracking",
+        "Mailcheck": "library",
+        "jQuery Cookie": "library",
+        "Backbone.js": "library"
+      },
+      "evidence": {
+        "Backbone.js": {
+          "where": "https://lesta.ru/static/2026.8/plugins/backbone/backbone-min.js",
+          "tool": "Tech-Stack-Discovery (Markup Analyzer)",
+          "method": "Backbone AMD wrapper and release object"
+        },
+        "Raven.js": {
+          "where": "https://lesta.ru/registration/static/2026.6/plugins/raven-js/raven.min.js",
+          "tool": "Tech-Stack-Discovery (Markup Analyzer)",
+          "method": "Raven.js release version"
+        }
+      }
+    },
+    {
+      "label": "scan-2026-11-29_14-56-26_https-turbo-casino.gg",
+      "kind": "inventory",
+      "path": "scan-2026-11-29_14-56-26_https-turbo-casino.gg",
+      "expected": [
+        "Intercom",
+        "Web App Manifest",
+        "React"
+      ],
+      "excluded": [
+        "Sphinx",
+        "Leaflet",
+        "Servicepipe Widget CAPTCHA",
+        "Stripe"
+      ],
+      "versions": {},
+      "annotation": "Captured project artifacts and their verified offline observations.",
+      "categories": {
+        "Web App Manifest": "web_standard",
+        "Intercom": "customer_support"
+      }
+    },
+    {
+      "label": "scan-2026-11-29_09-49-47_okko.tv",
+      "kind": "inventory",
+      "path": "scan-2026-11-29_09-49-47_okko.tv",
+      "expected": [
+        "nginx"
+      ],
+      "excluded": [
+        "Sphinx",
+        "Servicepipe Widget CAPTCHA",
+        "Servicepipe Digital Fraud Protection"
+      ],
+      "versions": {},
+      "annotation": "Captured project artifacts and their verified offline observations.",
+      "categories": {
+        "nginx": "web_server"
+      }
+    },
+    {
+      "label": "scan-2026-11-29_15-35-09_https-turbo-casino.gg",
+      "kind": "inventory",
+      "path": "scan-2026-11-29_15-35-09_https-turbo-casino.gg",
+      "expected": [
+        "Intercom",
+        "Web App Manifest",
+        "React"
+      ],
+      "excluded": [
+        "Sphinx",
+        "Leaflet",
+        "Servicepipe Widget CAPTCHA",
+        "Stripe"
+      ],
+      "versions": {},
+      "annotation": "Captured project artifacts and their verified offline observations.",
+      "categories": {
+        "Web App Manifest": "web_standard",
+        "Intercom": "customer_support"
+      }
+    },
+    {
+      "label": "aioconsole docs",
+      "kind": "artifact",
+      "path": "share/doc/python3-aioconsole/html/index.html",
+      "url_path": "/index.html",
+      "mime": "text/html",
+      "sha256": "8832ae1ecde9bfb240a3e73b4816b6c16fe5e9b772200b0d34ea0be07cd41ce4",
+      "source": "https://aioconsole.readthedocs.io/en/latest/",
+      "package": "python3-aioconsole",
+      "expected": [
+        "Sphinx"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom"
+      ],
+      "versions": {},
+      "categories": {
+        "Sphinx": "static_site_generator"
+      },
+      "evidence": {
+        "Sphinx": {
+          "where": "https://example.test/index.html",
+          "tool": "Tech-Stack-Discovery (Fingerprint Catalog)",
+          "method": "relative_script suffix _static/"
+        }
+      }
+    },
+    {
+      "label": "NetworkX docs",
+      "kind": "artifact",
+      "path": "share/doc/python3-networkx/html/index.html",
+      "url_path": "/index.html",
+      "mime": "text/html",
+      "sha256": "017f6689ee2f41f0c9432bf22a712fc6fcb6033a32d2ddb98e5dc91ad2a546ca",
+      "source": "https://networkx.org/documentation/stable/",
+      "package": "python3-networkx",
+      "expected": [
+        "Sphinx"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom"
+      ],
+      "versions": {},
+      "categories": {
+        "Sphinx": "static_site_generator"
+      },
+      "evidence": {
+        "Sphinx": {
+          "where": "https://example.test/index.html",
+          "tool": "Tech-Stack-Discovery (Fingerprint Catalog)",
+          "method": "relative_script suffix _static/"
+        }
+      }
+    },
+    {
+      "label": "Passlib docs",
+      "kind": "artifact",
+      "path": "share/doc/python3-passlib/html/index.html",
+      "url_path": "/index.html",
+      "mime": "text/html",
+      "sha256": "be2bf1329677a5c6d1c44b5afb88eaa198dfe6a04ca07e58c902e35c7a5bef43",
+      "source": "https://passlib.readthedocs.io/en/stable/",
+      "package": "python3-passlib",
+      "expected": [
+        "Sphinx"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom"
+      ],
+      "versions": {},
+      "categories": {
+        "Sphinx": "static_site_generator"
+      },
+      "evidence": {
+        "Sphinx": {
+          "where": "https://example.test/index.html",
+          "tool": "Tech-Stack-Discovery (Fingerprint Catalog)",
+          "method": "relative_script suffix _static/"
+        }
+      }
+    },
+    {
+      "label": "Clipboard.js distribution",
+      "kind": "artifact",
+      "path": "share/nodejs/clipboard/dist/clipboard.js",
+      "url_path": "/clipboard.js",
+      "mime": "application/javascript",
+      "sha256": "662a3dc6f612dbc19f3ec1dbeaf479fd4314a89a695c8e416f32d39ca2ef562f",
+      "source": "https://github.com/zenorocha/clipboard.js",
+      "package": "node-clipboard",
+      "expected": [
+        "Clipboard.js"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom",
+        "Sphinx"
+      ],
+      "versions": {
+        "Clipboard.js": "2.0.11"
+      },
+      "categories": {
+        "Clipboard.js": "library"
+      }
+    },
+    {
+      "label": "Lunr.js distribution",
+      "kind": "artifact",
+      "path": "share/javascript/lunr/lunr.js",
+      "url_path": "/lunr.js",
+      "mime": "application/javascript",
+      "sha256": "ab3c264f2fe2b7e05039bd19bbc4cf348fed3b9ab5b0c9dfd6c7ce9e893e7952",
+      "source": "https://github.com/olivernn/lunr.js",
+      "package": "libjs-lunr",
+      "expected": [
+        "Lunr.js"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom",
+        "Sphinx"
+      ],
+      "versions": {
+        "Lunr.js": "2.3.9"
+      },
+      "categories": {
+        "Lunr.js": "library"
+      }
+    },
+    {
+      "label": "Normalize.css distribution",
+      "kind": "artifact",
+      "path": "share/javascript/normalize.css/normalize.css",
+      "url_path": "/normalize.css",
+      "mime": "text/css",
+      "sha256": "580818700724d42d7fcc4979b0197971fca1c6d2e0286769237a0ac897df5512",
+      "source": "https://github.com/necolas/normalize.css",
+      "package": "node-normalize.css",
+      "expected": [
+        "Normalize.css"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom",
+        "Sphinx"
+      ],
+      "versions": {
+        "Normalize.css": "8.0.1"
+      },
+      "categories": {
+        "Normalize.css": "library"
+      }
+    },
+    {
+      "label": "Bootstrap CSS control",
+      "kind": "artifact",
+      "path": "share/javascript/bootstrap5/css/bootstrap.min.css",
+      "url_path": "/bootstrap.min.css",
+      "mime": "text/css",
+      "sha256": "754547fb122126e256b34419cfabab1b642026514d7df8aadbf927e1c414a651",
+      "source": "https://github.com/twbs/bootstrap",
+      "package": "libjs-bootstrap5",
+      "expected": [
+        "Bootstrap"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom",
+        "Sphinx"
+      ],
+      "versions": {
+        "Bootstrap": "5.3.8"
+      },
+      "categories": {
+        "Bootstrap": "library"
+      }
+    },
+    {
+      "label": "D3 distribution",
+      "kind": "artifact",
+      "path": "share/javascript/d3/d3.js",
+      "url_path": "/d3.js",
+      "mime": "application/javascript",
+      "sha256": "c42f88434ef4aca5d0b479fda0f8f162a05c5b42275c33cb689d31f32d8e1351",
+      "source": "https://github.com/d3/d3",
+      "package": "libjs-d3",
+      "expected": [
+        "D3.js"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom",
+        "Sphinx",
+        "Clipboard.js",
+        "Lunr.js",
+        "URI.js",
+        "Raven.js"
+      ],
+      "versions": {
+        "D3.js": "3.5.16"
+      },
+      "categories": {
+        "D3.js": "library"
+      },
+      "evidence": {
+        "D3.js": {
+          "where": "https://example.test/d3.js",
+          "tool": "Tech-Stack-Discovery (Markup Analyzer)",
+          "method": "D3 release wrapper"
+        }
+      }
+    },
+    {
+      "label": "Handlebars distribution",
+      "kind": "artifact",
+      "path": "share/nodejs/handlebars/dist/handlebars.js",
+      "url_path": "/handlebars.js",
+      "mime": "application/javascript",
+      "sha256": "16bbfcad37e41eb950d6a9623c03df7b6d8ff5c296322027bacf455ca67af7ec",
+      "source": "https://github.com/handlebars-lang/handlebars.js",
+      "package": "node-handlebars",
+      "expected": [
+        "Handlebars"
+      ],
+      "excluded": [
+        "Square Web Payments SDK",
+        "Apache mod_wsgi",
+        "Intercom",
+        "Sphinx",
+        "Clipboard.js",
+        "Lunr.js",
+        "URI.js",
+        "Raven.js"
+      ],
+      "versions": {},
+      "categories": {
+        "Handlebars": "library"
+      }
+    },
+    {
+      "label": "rimraf ESM source map",
+      "kind": "artifact",
+      "path": "share/nodejs/rimraf/dist/esm/bin.mjs.map",
+      "url_path": "/bin.mjs.map",
+      "mime": "application/octet-stream",
+      "sha256": "71ce870e1496cfa9f92d21d420fd3da97f3aad510d517d765c9aa68d7507c0b9",
+      "source": "https://github.com/isaacs/rimraf",
+      "package": "node-rimraf",
+      "expected": [
+        "Source Map"
+      ],
+      "excluded": [
+        "TypeScript",
+        "Node.js",
+        "D3.js"
+      ],
+      "versions": {
+        "Source Map": "3"
+      },
+      "categories": {
+        "Source Map": "build_tools"
+      },
+      "evidence": {
+        "Source Map": {
+          "where": "https://example.test/bin.mjs.map",
+          "tool": "Tech-Stack-Discovery (Structured Artifact Analyzer)",
+          "method": "sources, names and encoded mappings"
+        }
+      }
+    },
+    {
+      "label": "jridgewell/source-map UMD source map",
+      "kind": "artifact",
+      "path": "share/nodejs/@jridgewell/source-map/dist/source-map.umd.js.map",
+      "url_path": "/source-map.umd.js.map",
+      "mime": "application/octet-stream",
+      "sha256": "c0e9d85547d513d7e7244839a6312737bc36a820c27374f962259ad59d7bedee",
+      "source": "https://github.com/jridgewell/source-map",
+      "package": "node-ampproject-remapping",
+      "expected": [
+        "Source Map"
+      ],
+      "excluded": [
+        "TypeScript",
+        "Node.js",
+        "D3.js"
+      ],
+      "versions": {
+        "Source Map": "3"
+      },
+      "categories": {
+        "Source Map": "build_tools"
+      },
+      "evidence": {
+        "Source Map": {
+          "where": "https://example.test/source-map.umd.js.map",
+          "tool": "Tech-Stack-Discovery (Structured Artifact Analyzer)",
+          "method": "sources, names and encoded mappings"
+        }
+      }
+    },
+    {
+      "label": "scan-2026-11-29_09-13-15_lesta.ru HAR projection",
+      "kind": "inventory-har",
+      "path": "scan-2026-11-29_09-13-15_lesta.ru",
+      "origin": "https://lesta.ru",
+      "expected": [
+        "jQuery"
+      ],
+      "excluded": [
+        "Sphinx",
+        "Square Web Payments SDK"
+      ],
+      "categories": {
+        "jQuery": "library"
+      },
+      "versions": {},
+      "annotation": "Projected HAR 1.2 from saved HTTP inventory; original response bodies and retained headers."
+    },
+    {
+      "label": "scan-2026-11-29_09-49-47_okko.tv HAR projection",
+      "kind": "inventory-har",
+      "path": "scan-2026-11-29_09-49-47_okko.tv",
+      "origin": "https://okko.tv",
+      "expected": [
+        "nginx"
+      ],
+      "excluded": [
+        "Sphinx",
+        "Cloudflare Turnstile"
+      ],
+      "categories": {
+        "nginx": "web_server"
+      },
+      "versions": {},
+      "annotation": "Projected HAR 1.2 from saved HTTP inventory; original response bodies and retained headers.",
+      "evidence": {
+        "nginx": {
+          "where": "https://okko.tv/",
+          "tool": "Tech-Stack-Discovery (Header Analyzer)",
+          "method": "HTTP Server response header"
+        }
+      }
+    },
+    {
+      "label": "scan-2026-11-29_14-56-26_https-turbo-casino.gg HAR projection",
+      "kind": "inventory-har",
+      "path": "scan-2026-11-29_14-56-26_https-turbo-casino.gg",
+      "origin": "https://turbo-casino.gg",
+      "expected": [
+        "Web App Manifest"
+      ],
+      "excluded": [
+        "Sphinx",
+        "Leaflet"
+      ],
+      "categories": {
+        "Web App Manifest": "web_standard"
+      },
+      "versions": {},
+      "annotation": "Projected HAR 1.2 from saved HTTP inventory; original response bodies and retained headers.",
+      "evidence": {
+        "Web App Manifest": {
+          "where": "https://turbo-casino.gg/manifest.json",
+          "tool": "Tech-Stack-Discovery (Structured Artifact Analyzer)",
+          "method": "HTML rel=manifest link and matching JSON members"
+        }
+      }
+    }
+  ]
+}

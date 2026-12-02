@@ -1,0 +1,2373 @@
+{
+  "schema": 1,
+  "origin": {
+    "project": "Rapid7 Recog",
+    "release": "3.1.37",
+    "license": "BSD-2-Clause",
+    "license_sha256": "01fdfefde10cc10049c2924f6d9d4746d398d770af5c133ebced1fc41eaad38a",
+    "files": {
+      "apache_modules.xml": "99a88ac6f27350c76cda04dbe297cbe254f5ad2e8ab4bb69b60dbc74f2b41968"
+    }
+  },
+  "import": {
+    "input_rows": 297,
+    "products": 147,
+    "excluded_rows": {
+      "ambiguous_or_non_module_product": 3
+    }
+  },
+  "products": [
+    {
+      "name": "Apache mod_access",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_access"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_access_compat",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_access_compat"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_actions",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_actions"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_alias",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_alias"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_allowmethods",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_allowmethods"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_asis",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_asis"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_anon",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_anon"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_basic",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_basic"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_dbm",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_dbm"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_digest",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_digest"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_form",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_form"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_ldap",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_ldap"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_oracle",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_oracle"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_pgsql",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_pgsql"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_auth_radius",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_auth_radius"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_alias",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_alias"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_anon",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_anon"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_core",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_core"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_dbd",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_dbd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_dbm",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_dbm"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_default",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_default"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_file",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_file"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authn_socache",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authn_socache"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authnz_fcgi",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authnz_fcgi"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authnz_ldap",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authnz_ldap"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_core",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_core"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_dbd",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_dbd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_dbm",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_dbm"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_default",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_default"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_groupfile",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_groupfile"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_host",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_host"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_owner",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_owner"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_authz_user",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_authz_user"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_autoindex",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_autoindex"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_brotli",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_brotli"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_buffer",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_buffer"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_cache",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_cache"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_cache_disk",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_cache_disk"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_cache_socache",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_cache_socache"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_cern_meta",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_cern_meta"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_cgi",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_cgi"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_cgid",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_cgid"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_charset_lite",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_charset_lite"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_data",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_data"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dav",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dav"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dav_fs",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dav_fs"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dav_lock",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dav_lock"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dav_svn",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dav_svn"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dbd",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dbd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_deflate",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_deflate"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dialup",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dialup"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dir",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dir"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_disk_cache",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_disk_cache"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dontdothat",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dontdothat"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_dumpio",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_dumpio"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_echo",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_echo"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_env",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_env"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_example",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_example"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_example_hooks",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_example_hooks"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_expires",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_expires"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_ext_filter",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_ext_filter"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_fcgid",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_fcgid"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_file_cache",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_file_cache"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_filter",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_filter"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_frontpage",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_frontpage"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_gzip",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_gzip"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_headers",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_headers"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_heartbeat",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_heartbeat"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_heartmonitor",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_heartmonitor"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_http2",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_http2"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_ident",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_ident"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_imagemap",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_imagemap"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_imap",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_imap"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_include",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_include"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_info",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_info"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_isapi",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_isapi"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_jk",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_jk"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_jk2",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_jk2"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_lbmethod_bybusyness",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_lbmethod_bybusyness"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_lbmethod_byrequests",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_lbmethod_byrequests"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_lbmethod_bytraffic",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_lbmethod_bytraffic"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_lbmethod_heartbeat",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_lbmethod_heartbeat"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_ldap",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_ldap"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_log_config",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_log_config"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_log_debug",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_log_debug"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_log_forensic",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_log_forensic"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_logio",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_logio"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_lua",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_lua"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_macro",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_macro"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_md",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_md"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_mem_cache",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_mem_cache"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_mime",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_mime"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_mime_magic",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_mime_magic"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_negotiation",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_negotiation"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_nw_ssl",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_nw_ssl"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_perl",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_perl"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_privileges",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_privileges"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_ajp",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_ajp"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_balancer",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_balancer"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_connect",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_connect"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_express",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_express"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_fcgi",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_fcgi"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_fdpass",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_fdpass"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_ftp",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_ftp"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_hcheck",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_hcheck"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_html",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_html"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_http",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_http"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_http2",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_http2"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_scgi",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_scgi"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_uwsgi",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_uwsgi"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_proxy_wstunnel",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_proxy_wstunnel"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_python",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_python"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_ratelimit",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_ratelimit"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_reflector",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_reflector"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_remoteip",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_remoteip"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_reqtimeout",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_reqtimeout"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_request",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_request"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_rewrite",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_rewrite"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_sed",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_sed"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_session",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_session"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_session_cookie",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_session_cookie"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_session_crypto",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_session_crypto"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_session_dbd",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_session_dbd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_setenvif",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_setenvif"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_slotmem_plain",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_slotmem_plain"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_slotmem_shm",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_slotmem_shm"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_so",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_so"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_socache_dbm",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_socache_dbm"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_socache_dc",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_socache_dc"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_socache_memcache",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_socache_memcache"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_socache_shmcb",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_socache_shmcb"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_speling",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_speling"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_ssl",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_ssl"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_status",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_status"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_substitute",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_substitute"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_suexec",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_suexec"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_unique_id",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_unique_id"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_unixd",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_unixd"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_userdir",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_userdir"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_usertrack",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_usertrack"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_version",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_version"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_vhost_alias",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_vhost_alias"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_watchdog",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_watchdog"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_wsgi",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_wsgi"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Apache mod_xml2enc",
+      "category": "web_server_module",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/rapid7/recog/blob/main/xml/apache_modules.xml",
+      "origin": "rapid7-recog",
+      "patterns": [
+        [
+          [
+            "server_component",
+            "Apache",
+            "mod_xml2enc"
+          ]
+        ]
+      ]
+    }
+  ]
+}

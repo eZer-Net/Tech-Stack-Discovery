@@ -1,0 +1,10 @@
+https://site.test/
+https://site.test/shop/
+https://site.test/about
+https://site.test/old
+https://site.test/new
+https://site.test/items/42
+https://site.test/assets/app.js
+https://site.test/assets/site.css
+https://site.test/logo.png
+https://site.test/assets/app.js.map

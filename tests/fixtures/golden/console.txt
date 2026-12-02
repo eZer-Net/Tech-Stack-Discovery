@@ -1,0 +1,196 @@
+TECH-STACK-DISCOVERY
+Artifact-first Technology Fingerprinting · v1.0.0
+
+    ┌─[ [1/5] OBJECT VALIDATION ]
+    │
+    │  Assets         : 1
+    │  Page depth     : 2
+    │  Artifact depth : 2
+    │
+    │  SCOPE
+    │    Explicit assets and known ports
+    │
+    │  RESOURCE POLICY
+    │    Exact navigation host
+    │    Linked static dependencies on child hosts
+    │    Other links observation only
+    │
+    │  Configuration : /private/var/folders/z4/mc4hp6l973n497pjnt34s89m0000gp/T/opencode/golden-ws/settings.json
+    │
+    │  ✓ Validation completed
+    │
+    └─
+
+    ┌─[ [2/5] ARTIFACT COLLECTION ]
+    │
+    │  Assets         : 1
+    │  Page depth     : 2
+    │  Artifact depth : 2
+    │  Asset          : https://site.test/
+    │
+    │  Collection started...
+    │
+    └─
+
+    ┌─[ https://site.test/ ]
+    │
+    │  Depth : 0 / 2
+    │  HTTP  : 200 OK
+    │
+    │  REFERENCES
+    │    Found        : 6
+    │    Queued       : 5
+    │    Out of scope : 1
+    │
+    │  QUEUED NAVIGATION
+    │    + https://site.test/shop/
+    │    + https://site.test/about
+    │
+    │  QUEUED DEPENDENCIES
+    │    + JavaScript : app.js
+    │    + CSS : site.css
+    │    + Image : logo.png
+    │
+    │  Full references: references.jsonl
+    │
+    └─
+
+    ┌─[ https://site.test/shop/ ]
+    │
+    │  Depth : 1 / 2
+    │  HTTP  : 200 OK
+    │
+    │  REFERENCES
+    │    Found      : 4
+    │    Queued     : 2
+    │    Duplicates : 2
+    │
+    │  QUEUED NAVIGATION
+    │    + https://site.test/old
+    │    + https://site.test/items/42
+    │
+    │  Full references: references.jsonl
+    │
+    └─
+
+    ┌─[ https://site.test/about ]
+    │
+    │  Depth : 1 / 2
+    │  HTTP  : 200 OK
+    │
+    │  No references found
+    │
+    └─
+
+    ┌─[ https://site.test/old ]
+    │
+    │  Depth : 2 / 2
+    │  HTTP  : 307 Temporary Redirect
+    │
+    │  REDIRECT
+    │    From : https://site.test/old
+    │    To   : https://site.test/new [follow]
+    │
+    └─
+
+    ┌─[ https://site.test/new ]
+    │
+    │  Depth : 2 / 2
+    │  HTTP  : 200 OK
+    │
+    │  No references found
+    │
+    └─
+
+    ┌─[ https://site.test/items/42 ]
+    │
+    │  Depth : 2 / 2
+    │  HTTP  : 200 OK
+    │
+    │  REFERENCES
+    │    Found      : 1
+    │    Duplicates : 1
+    │
+    │  Full references: references.jsonl
+    │
+    └─
+
+    ┌─[ https://site.test/ ]
+    │
+    │  Requests   : 10
+    │  References : 12
+    │  Artifacts  : 11
+    │
+    │  DISCOVERY
+    │    Out of scope                 : 1
+    │    Linked dependencies          : 0
+    │    Depth-limited                : 0
+    │    Point URL navigation skipped : 0
+    │
+    │  Coverage : Within policy
+    │
+    └─
+
+    ┌─[ [3/5] TECHNOLOGY IDENTIFICATION ]
+    │
+    │  INPUT
+    │    Artifacts : 11
+    │
+    │  ANALYZERS
+    │    Static Analyzer
+    │    Header Analyzer
+    │    Package Analyzer
+    │    Cookie Signature Analyzer
+    │
+    │  RESULTS
+    │    Evidence collected : 19
+    │    Analyzer issues    : 0
+    │
+    └─
+
+    ┌─[ [4/5] EVIDENCE AGGREGATION ]
+    │
+    │  Evidence records : 19
+    │  Technologies     : 5
+    │
+    │  CONFIDENCE
+    │    Certain : 11
+    │    Likely  : 8
+    │    Unsure  : 0
+    │
+    └─
+
+    ┌─[ https://site.test/ ]
+    │
+    │  library: core-js 3.4.1, Spin.js, Swiper 6.8.1
+    │  protocol: HTTP/1.1
+    │  web_security: Web security (HTTP observations)
+    │
+    └─
+
+    ┌─[ [5/5] REPORT GENERATION ]
+    │
+    │  SCAN RESULTS
+    │    Technologies : 5
+    │    Artifacts    : 11
+    │    Coverage     : Within policy
+    │
+    │  ANALYZERS
+    │    Issues         : 0
+    │    External runs  : 0
+    │    External skips : 0
+    │
+    │  OUTPUT
+    │    Report : /private/var/folders/z4/mc4hp6l973n497pjnt34s89m0000gp/T/opencode/golden-ws/results/scan-2026-11-29_09-33-51_https-site.test/technologies.json
+    │    Logs   : /private/var/folders/z4/mc4hp6l973n497pjnt34s89m0000gp/T/opencode/golden-ws/results/scan-2026-11-29_09-33-51_https-site.test/logs
+    │
+    │  PENTESTER DASHBOARD
+    │    Import the generated technologies.json report
+    │    into Pentester Dashboard to review and manage
+    │    discovered technologies.
+    │
+    │    https://github.com/eZer-Net/pentester-dashboard/
+    │
+    │  ✓ Report successfully generated
+    │
+    └─
